@@ -1,0 +1,13 @@
+com\masakun\geyseranvilcompat\calculator\AnvilCalculator.class
+com\masakun\geyseranvilcompat\listener\AnvilOpenListener.class
+com\masakun\geyseranvilcompat\gui\AnvilGUIManager$AnvilGUIData.class
+com\masakun\geyseranvilcompat\ui\AnvilUI.class
+com\masakun\geyseranvilcompat\processor\AnvilProcessor.class
+com\masakun\geyseranvilcompat\listener\AnvilGUIClickListener.class
+com\masakun\geyseranvilcompat\data\AnvilCombinationData.class
+com\masakun\geyseranvilcompat\gui\AnvilGUIManager.class
+com\masakun\geyseranvilcompat\data\ProcessResult.class
+com\masakun\geyseranvilcompat\listener\ChatInputListener.class
+com\masakun\geyseranvilcompat\listener\AnvilClickListener.class
+com\masakun\geyseranvilcompat\listener\AnvilGUICloseListener.class
+com\masakun\geyseranvilcompat\GeyserAnvilCompatPlugin.class

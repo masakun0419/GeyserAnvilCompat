@@ -1,0 +1,13 @@
+name: GeyserAnvilCompat
+main: com.masakun.geyseranvilcompat.GeyserAnvilCompatPlugin
+version: 0.1.0
+api-version: 1.19
+author: masakun
+description: Custom anvil UI for Geyser Bedrock players with EcoEnchants compatibility
+
+depend:
+  - EcoEnchants
+
+softdepend:
+  - Geyser-Spigot
+  - floodgate
